@@ -1,4 +1,4 @@
-﻿{
+{
     "format":  1,
     "title":  {
                   "en":  "LL DSH Plugin Index",
@@ -16,7 +16,7 @@
                                       "zh":  "情绪与生理状态"
                                   },
                         "description":  {
-                                            "en":  "Persona emotion \u0026 physiology state engine (fatigue, stress, HR/HRV, mood decay, menstrual cycle simulation) injected into system-prompt tone directives; native settings section and emotion_status tool.",
+                                            "en":  "Persona emotion and physiology state engine (fatigue, stress, HR/HRV, mood decay, menstrual cycle simulation) injected into system-prompt tone directives; native settings section and emotion_status tool.",
                                             "zh":  "人设情绪与生理状态引擎（疲劳、压力、心率/HRV、情绪衰减、月经周期模拟），注入系统提示词语气指令；自带原生设置面板与 emotion_status 工具。"
                                         },
                         "author":  "ACGN-leilei",
@@ -28,11 +28,11 @@
                         "versions":  [
                                          {
                                              "version":  "0.1.2",
-                                             "publishTimestamp":  1798787822,
+                                             "publishTimestamp":  1798787976,
                                              "source":  {
                                                             "type":  "git",
                                                             "url":  "https://github.com/ACGN-leilei/dsh-emotion-physio",
-                                                            "commit":  "HEAD"
+                                                            "commit":  "842caa18e689351c46da22a6d8719e911d75de72"
                                                         },
                                              "engines":  {
                                                              "dsh":  "\u003e=0.2.1-rc.2"
