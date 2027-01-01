@@ -1,0 +1,4 @@
+﻿node_modules/
+*.tgz
+lib/persona-state.json
+*.bak-*

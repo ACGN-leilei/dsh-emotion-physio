@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Emotion-Physio Persona",
+    "description": "Physio/emotion state engine injecting tone directives into the system prompt; provides a native Emotion-Physio settings section and the emotion_status tool."
+  }
+}

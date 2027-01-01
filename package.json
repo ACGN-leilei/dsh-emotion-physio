@@ -1,0 +1,62 @@
+﻿{
+  "name": "dsh-emotion-physio",
+  "version": "0.1.2",
+  "description": "DSH persona plugin: physio/emotion state engine (fatigue, stress, HR/HRV, mood decay, menstrual cycle simulation) injected into system-prompt tone directives; native settings section and emotion_status tool.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "lib/persona.mjs",
+    "lib/chat.mjs",
+    "lib/physio.mjs",
+    "lib/emotion.mjs",
+    "lib/menstrual.mjs",
+    "locale/en.json",
+    "locale/zh.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ACGN-leilei/dsh-emotion-physio.git"
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.0.5"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.18.5"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "persona",
+    "emotion",
+    "physio",
+    "menstrual"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}
+

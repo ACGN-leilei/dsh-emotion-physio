@@ -1,0 +1,4 @@
+# dsh-emotion-physio bundle patch: system-prompt/assemble hook + emotion_status tool
+- insert:
+    - id: dsh-emotion-physio
+      name: dsh-emotion-physio
